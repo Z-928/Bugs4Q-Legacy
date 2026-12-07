@@ -1,5 +1,5 @@
 # Bugs4Q
-### The latest dataset is Bugs4Q https://github.com/Z-928/Bugs4Q
+### Bugs4Q https://github.com/Z-928/Bugs4Q
 ## Label
 **Bug Id**: Our own defined number  
 
